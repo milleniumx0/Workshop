@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>[Your Name] | The Digital Wanderer</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Cormorant Garamond (Serif) & Inter (Sans) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .font-serif { font-family: 'Cormorant Garamond', serif; }
+        /* Custom subtle ink grain effect */
+        .ink-grain {
+            background-image: radial-gradient(rgba(255,255,255,0.03) 1px, transparent 0);
+            background-size: 24px 24px;
+        }
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        ink: {
+                            deep: '#0B0B0C',
+                            dark: '#121214',
+                            light: '#1C1C1F',
+                            border: '#2A2A2E'
+                        },
+                        ronin: {
+                            DEFAULT: '#9A1C1C',
+                            dark: '#7F1212',
+                            light: '#EF4444'
+                        },
+                        parchment: '#F4F1EA'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-ink-deep text-slate-300 antialiased ink-grain">
+
+    <!-- 1. NAVIGATION BAR -->
+    <nav class="sticky top-0 z-50 bg-ink-deep/90 backdrop-blur-md border-b border-ink-border">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <a href="#" class="font-serif text-2xl font-bold tracking-widest text-parchment hover:text-ronin transition">
+                [YOUR NAME].
+            </a>
+            <div class="hidden md:flex space-x-10 font-serif text-lg tracking-wider text-slate-400">
+                <a href="#home" class="hover:text-parchment transition">The Path</a>
+                <a href="#about" class="hover:text-parchment transition">The Artisan</a>
+                <a href="#projects" class="hover:text-parchment transition">Artifacts</a>
+                <a href="#services" class="hover:text-parchment transition">Offerings</a>
+                <a href="#experience" class="hover:text-parchment transition">Chronicles</a>
+                <a href="#contact" class="hover:text-parchment transition">Seek Alliance</a>
+            </div>
+            <a href="#contact" class="font-serif tracking-wider border border-ronin text-parchment px-6 py-2 rounded-none hover:bg-ronin transition shadow-sm">
+                Initiate
+            </a>
+        </div>
+    </nav>
+
+    <!-- 2. HERO SECTION -->
+    <section id="home" class="py-24 lg:py-36 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-12 items-center">
+        <div>
+            <span class="text-ronin font-serif tracking-widest uppercase text-sm border border-ronin/30 px-3 py-1 bg-ronin/5">
+                Wandering with Intent
+            </span>
+            <h1 class="font-serif text-5xl sm:text-6xl lg:text-7xl font-bold text-parchment mt-6 leading-tight">
+                Mastery is a <br><span class="italic text-ronin">journey</span>, not a crossroad.
+            </h1>
+            <p class="mt-6 text-md text-slate-400 leading-relaxed max-w-lg">
+                I am a [Your Profession/Role, e.g., Full-Stack Engineer / Creative Director]. I don't anchor myself to single trends. I wander through challenging technical terrain to construct flawless, high-performance digital ecosystems.
+            </p>
+            <div class="mt-10 flex flex-wrap gap-6 font-serif tracking-wider text-lg">
+                <a href="#projects" class="bg-ronin text-parchment px-8 py-3 hover:bg-ronin-dark transition">
+                    Examine Artifacts
+                </a>
+                <a href="#contact" class="border border-ink-border text-slate-400 px-8 py-3 hover:text-parchment hover:border-parchment transition">
+                    Speak Across Wastes
+                </a>
+            </div>
+        </div>
+        <div class="flex justify-center">
+            <!-- Gritty framed image wrapper simulating an ink wash portrait -->
+            <div class="relative w-72 h-96 bg-ink-light p-3 border border-ink-border shadow-2xl group">
+                <div class="absolute inset-0 border border-ronin/20 m-1 pointer-events-none"></div>
+                <img src="https://via.placeholder.com/400x600" alt="Vagabond Portrait" class="w-full h-full object-cover grayscale contrast-125 opacity-80 group-hover:grayscale-0 transition duration-500">
+                <div class="absolute bottom-6 -right-4 bg-ronin text-parchment px-4 py-1 text-xs font-serif tracking-widest uppercase transform rotate-90 origin-bottom-right">
+                    [Your Industry] Artisan
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <hr class="border-ink-border max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <!-- 3. ABOUT ME SECTION (The Artisan) -->
+    <section id="about" class="py-24 bg-ink-dark">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-12 items-start">
+                <div class="md:col-span-1">
+                    <h2 class="font-serif text-4xl font-bold text-parchment tracking-wide">The Way of the Craftsman</h2>
+                    <div class="w-12 h-[2px] bg-ronin mt-4"></div>
+                    <p class="mt-6 text-sm text-slate-400 italic font-serif">
+                        "Fixing your eyes on a single leaf prevents you from seeing the tree. Fixing your eyes on the tree prevents you from seeing the forest."
+                    </p>
+                </div>
+                <div class="md:col-span-2 text-slate-400 space-y-6 text-base leading-relaxed">
+                    <p>
+                        [Insert your personal story here. Frame your career as an ongoing exploration. Talk about your discipline, how you taught yourself complex frameworks, and why you thrive when venturing out of your comfort zone to solve volatile technical friction.]
+                    </p>
+                </div>
+            </div>
+            
+            <!-- Technical Toolkit Grid -->
+            <div class="mt-20 grid md:grid-cols-3 gap-8">
+                <!-- Box 1 -->
+                <div class="p-8 bg-ink-deep border border-ink-border rounded-none relative">
+                    <div class="absolute top-0 left-0 w-1 h-full bg-ronin/40"></div>
+                    <div class="text-ronin text-2xl mb-4"><i class="fa-solid fa-compass"></i></div>
+                    <h3 class="font-serif text-xl font-semibold text-parchment tracking-wide mb-2">Primary Weapons</h3>
+                    <p class="text-slate-500 text-xs mb-4">The tech stacks and architectural languages I rely on to shape solutions.</p>
+                    <div class="flex flex-wrap gap-2 text-xs font-mono text-slate-400">
+                        <span class="bg-ink-light border border-ink-border px-2.5 py-1">TypeScript</span>
+                        <span class="bg-ink-light border border-ink-border px-2.5 py-1">Next.js</span>
+                        <span class="bg-ink-light border border-ink-border px-2.5 py-1">PostgreSQL</span>
+                    </div>
+                </div>
+                <!-- Box 2 -->
+                <div class="p-8 bg-ink-deep border border-ink-border rounded-none relative">
+                    <div class="absolute top-0 left-0 w-1 h-full bg-slate-700"></div>
+                    <div class="text-slate-400 text-2xl mb-4"><i class="fa-solid fa-scroll"></i></div>
+                    <h3 class="font-serif text-xl font-semibold text-parchment tracking-wide mb-2">Secondary Iron</h3>
+                    <p class="text-slate-500 text-xs mb-4">Supporting structural software environments and design utilities.</p>
+                    <div class="flex flex-wrap gap-2 text-xs font-mono text-slate-400">
+                        <span class="bg-ink-light border border-ink-border px-2.5 py-1">Figma</span>
+                        <span class="bg-ink-light border border-ink-border px-2.5 py-1">Docker</span>
+                        <span class="bg-ink-light border border-ink-border px-2.5 py-1">TailwindCSS</span>
+                    </div>
+                </div>
+                <!-- Box 3 -->
+                <div class="p-8 bg-ink-deep border border-ink-border rounded-none relative">
+                    <div class="absolute top-0 left-0 w-1 h-full bg-slate-700"></div>
+                    <div class="text-slate-400 text-2xl mb-4"><i class="fa-solid fa-mountain"></i></div>
+                    <h3 class="font-serif text-xl font-semibold text-parchment tracking-wide mb-2">Philosophies</h3>
+                    <p class="text-slate-500 text-xs mb-4">The core cognitive traits guiding my execution and collaboration metrics.</p>
+                    <div class="flex flex-wrap gap-2 text-xs font-mono text-slate-400">
+                        <span class="bg-ink-light border border-ink-border px-2.5 py-1">Deep Focus</span>
+                        <span class="bg-ink-light border border-ink-border px-2.5 py-1">Clean Architecture</span>
+                        <span class="bg-ink-light border border-ink-border px-2.5 py-1">Adaptability</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. PORTFOLIO / ARTIFACTS SECTION -->
+    <section id="projects" class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="mb-16">
+            <span class="text-xs font-mono text-ronin uppercase tracking-widest">[ Proven Campaigns ]</span>
+            <h2 class="font-serif text-4xl font-bold text-parchment tracking-wide mt-2">Forged In Battle</h2>
+            <div class="w-12 h-[2px] bg-ronin mt-4"></div>
+        </div>
+
+        <div class="grid lg:grid-cols-2 gap-12">
+            <!-- Project Scroll 1 -->
+            <div class="bg-ink-dark border border-ink-border p-6 flex flex-col justify-between group hover:border-ronin/40 transition-all duration-300">
+                <div>
+                    <div class="w-full h-64 overflow-hidden bg-ink-deep mb-6 relative border border-ink-border">
+                        <img src="https://via.placeholder.com/800x450" alt="Artifact One Image" class="w-full h-full object-cover grayscale contrast-115 opacity-75 group-hover:scale-105 group-hover:opacity-100 transition duration-500">
+                    </div>
+                    <span class="text-xs font-mono text-ronin tracking-widest uppercase">[ System Architecture ]</span>
+                    <h3 class="font-serif text-2xl font-bold text-parchment mt-2 group-hover:text-ronin transition">[Project Name / Ledger Redesign]</h3>
+                    <p class="text-slate-400 text-sm mt-3 leading-relaxed">
+                        A full reconstruction of a legacy transaction pipeline. Stripped out redundant structural bloat to allow high throughput, yielding an immediate latency containment of 40%.
+                    </p>
+                </div>
+                <div class="flex items-center justify-between mt-8 pt-4 border-t border-ink-border font-serif">
+                    <span class="text-xs italic text-slate-500">Role: Sole Architect</span>
+                    <a href="#" class="text-parchment hover:text-ronin text-sm font-semibold tracking-wider">Breakdown &rarr;</a>
+                </div>
+            </div>
+
+            <!-- Project Scroll 2 -->
+            <div class="bg-ink-dark border border-ink-border p-6 flex flex-col justify-between group hover:border-ronin/40 transition-all duration-300">
+                <div>
+                    <div class="w-full h-64 overflow-hidden bg-ink-deep mb-6 relative border border-ink-border">
+                        <img src="https://via.placeholder.com/800x450" alt="Artifact Two Image" class="w-full h-full object-cover grayscale contrast-115 opacity-75 group-hover:scale-105 group-hover:opacity-100 transition duration-500">
+                    </div>
+                    <span class="text-xs font-mono text-ronin tracking-widest uppercase">[ Interface Design ]</span>
+                    <h3 class="font-serif text-2xl font-bold text-parchment mt-2 group-hover:text-ronin transition">[The Ronin Terminal]</h3>
+                    <p class="text-slate-400 text-sm mt-3 leading-relaxed">
+                        An ultra-minimal user interface concept crafted for data heavy environments, removing mental friction to accelerate operator speeds by nearly double.
+                    </p>
+                </div>
+                <div class="flex items-center justify-between mt-8 pt-4 border-t border-ink-border font-serif">
+                    <span class="text-xs italic text-slate-500">Role: Lead Designer</span>
+                    <a href="#" class="text-parchment hover:text-ronin text-sm font-semibold tracking-wider">Breakdown &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. SERVICES / OFFERINGS SECTION -->
+    <section id="services" class="py-24 bg-ink-deep border-y border-ink-border">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-20">
+                <h2 class="font-serif text-4xl font-bold text-parchment tracking-wide">Tactical Solutions</h2>
+                <div class="w-12 h-[2px] bg-ronin mx-auto mt-4"></div>
+                <p class="mt-4 text-sm text-slate-500">I do not offer templates. I offer dedicated custom engineering tailored to the terrain of your specific constraints.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="p-8 border border-ink-border bg-ink-dark/50 hover:bg-ink-dark transition">
+                    <h3 class="font-serif text-xl font-bold text-parchment border-b border-ink-border pb-3 mb-4">[Full Stack Execution]</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-6">From raw cloud structural provisioning down to granular user experience elements, I take your architecture all the way to completion with clean code guidelines.</p>
+                    <ul class="space-y-2 text-xs font-mono text-slate-500">
+                        <li><span class="text-ronin font-bold mr-2">/</span> End-to-End Build</li>
+                        <li><span class="text-ronin font-bold mr-2">/</span> Robust Security Paradigms</li>
+                        <li><span class="text-ronin font-bold mr-2">/</span> Custom APIs</li>
+                    </ul>
+                </div>
+                <!-- Service 2 -->
+                <div class="p-8 border border-ink-border bg-ink-dark/50 hover:bg-ink-dark transition">
+                    <h3 class="font-serif text-xl font-bold text-parchment border-b border-ink-border pb-3 mb-4">[Performance Remediation]</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-6">If your digital assets load slow, you drop users. I step in to dismantle bottlenecks, refine rendering, and optimize database executions accurately.</p>
+                    <ul class="space-y-2 text-xs font-mono text-slate-500">
+                        <li><span class="text-ronin font-bold mr-2">/</span> Runtime Speed Analysis</li>
+                        <li><span class="text-ronin font-bold mr-2">/</span> Database Clean Up</li>
+                        <li><span class="text-ronin font-bold mr-2">/</span> Optimization Scoring</li>
+                    </ul>
+                </div>
+                <!-- Service 3 -->
+                <div class="p-8 border border-ink-border bg-ink-dark/50 hover:bg-ink-dark transition">
+                    <h3 class="font-serif text-xl font-bold text-parchment border-b border-ink-border pb-3 mb-4">[Consultation / Audits]</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-6">Comprehensive system blueprint technical audits for teams seeking an external diagnostic lens on their software engineering stacks.</p>
+                    <ul class="space-y-2 text-xs font-mono text-slate-500">
+                        <li><span class="text-ronin font-bold mr-2">/</span> Architecture Reviews</li>
+                        <li><span class="text-ronin font-bold mr-2">/</span> Tech Stack Risk Mapping</li>
+                        <li><span class="text-ronin font-bold mr-2">/</span> Operational Roadmap Planning</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. EXPERIENCE / WORK TIMELINE SECTION -->
+    <section id="experience" class="py-24 max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-20">
+            <h2 class="font-serif text-4xl font-bold text-parchment tracking-wide">The Timeline of Wanderings</h2>
+            <div class="w-12 h-[2px] bg-ronin mx-auto mt-4 mb-6"></div>
+            <a href="#" class="font-serif tracking-widest text-xs border border-ink-border text-slate-400 px-4 py-2 hover:border-parchment hover:text-parchment transition">
+                <i class="fa-solid fa-download mr-2 text-ronin"></i> Pull Master Record (PDF CV)
+            </a>
+        </div>
+
+        <!-- Minimalist Line Timeline -->
+        <div class="relative border-l border-ink-border pl-8 space-y-12 ml-4">
+            <!-- Journey Stop 1 -->
+            <div class="relative">
+                <div class="absolute -left-[36px] top-1 w-4 h-4 bg-ink-deep border-2 border-ronin rounded-none rotate-45"></div>
+                <span class="text-xs font-mono text-ronin tracking-wider uppercase">[ 2024 — Present ]</span>
+                <h3 class="font-serif text-2xl font-bold text-parchment mt-1">[Freelance Ronin / Independent Engineer]</h3>
+                <h4 class="text-sm text-slate-500 italic mt-0.5">[Global Remote Operations]</h4>
+                <p class="mt-3 text-slate-400 text-sm leading-relaxed">
+                    Retained by various product teams worldwide to debug critical components, oversee structural refactoring loops, and ensure rapid, clean feature deliveries.
+                </p>
+            </div>
+            <!-- Journey Stop 2 -->
+            <div class="relative">
+                <div class="absolute -left-[36px] top-1 w-4 h-4 bg-ink-deep border-2 border-slate-700 rounded-none rotate-45"></div>
+                <span class="text-xs font-mono text-slate-500 tracking-wider uppercase">[ 2022 — 2024 ]</span>
+                <h3 class="font-serif text-2xl font-bold text-parchment mt-1">[Senior Infrastructure Engineer]</h3>
+                <h4 class="text-sm text-slate-500 italic mt-0.5">[Ironclad App Solutions]</h4>
+                <p class="mt-3 text-slate-400 text-sm leading-relaxed">
+                    Managed complex deployment logic pipelines. Directed technical initiatives which effectively reduced structural server run-costs across primary operations.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. SOCIAL PROOF / CREDIBILITY SECTION -->
+    <section class="py-20 bg-ink-dark border-y border-ink-border">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h3 class="font-serif text-center text-xs text-slate-500 tracking-widest uppercase mb-10">Crossed blades with camps at</h3>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 items-center justify-items-center opacity-40 grayscale contrast-150">
+                <div class="font-serif font-bold text-lg text-slate-400 tracking-widest">[ SHOGUN TECH ]</div>
+                <div class="font-serif font-bold text-lg text-slate-400 tracking-widest">[ KANBAN STUDIO ]</div>
+                <div class="font-serif font-bold text-lg text-slate-400 tracking-widest">[ APEX CORPS ]</div>
+                <div class="font-serif font-bold text-lg text-slate-400 tracking-widest">[ ORE LABS ]</div>
+            </div>
+
+            <!-- Single Testimonial -->
+            <div class="mt-20 max-w-2xl mx-auto bg-ink-deep p-8 border border-ink-border relative">
+                <span class="absolute -top-4 left-6 bg-ronin text-parchment text-xs font-mono px-2 py-0.5 uppercase tracking-widest">Verdict</span>
+                <blockquote class="font-serif text-slate-400 italic text-lg leading-relaxed pt-2">
+                    "They possess an uncommon discipline. They stepped into our broken production environments completely unphased, systematically isolated structural failure vectors, and brought everything into perfect functional alignment."
+                </blockquote>
+                <div class="mt-6 flex items-center gap-3">
+                    <div class="w-8 h-8 bg-slate-800 border border-ink-border rounded-none rotate-45 overflow-hidden flex items-center justify-center">
+                        <!-- Rotated image fix counter-rotation wrapper -->
+                        <img src="https://via.placeholder.com/100" alt="Client Headshot" class="-rotate-45 w-12 h-12 object-cover max-w-none">
+                    </div>
+                    <div class="ml-2">
+                        <h4 class="text-xs font-bold text-parchment tracking-wide">[K. Shimada]</h4>
+                        <p class="text-[10px] font-mono text-slate-500 uppercase">[VP of Engineering, Shogun Tech]</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. CONTACT PAGE / FORM SECTION (Seek Alliance) -->
+    <section id="contact" class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid md:grid-cols-2 gap-16">
+            <div>
+                <span class="text-xs font-mono text-ronin uppercase tracking-widest">[ Establish Contact ]</span>
+                <h2 class="font-serif text-4xl font-bold text-parchment tracking-wide mt-2">Summon the Wanderer</h2>
+                <div class="w-12 h-[2px] bg-ronin mt-4 mb-6"></div>
+                <p class="text-slate-400 text-sm leading-relaxed mb-8">
+                    If you require independent execution without micro-management, drop your parameters here. Let me know what you are looking to build or repair.
+                </p>
+                <div class="space-y-4 font-mono text-xs text-slate-400">
+                    <div class="flex items-center gap-4">
+                        <i class="fa-solid fa-envelope text-ronin w-4 text-center"></i>
+                        <a href="mailto:your.email@example.com" class="hover:text-parchment transition">your.email@example.com</a>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <i class="fa-brands fa-linkedin-in text-ronin w-4 text-center"></i>
+                        <a href="#" class="hover:text-parchment transition">linkedin.com/in/username</a>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <i class="fa-brands fa-github text-ronin w-4 text-center"></i>
+                        <a href="#" class="hover:text-parchment transition">github.com/username</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dark Form Template -->
+            <form action="#" method="POST" class="bg-ink-dark p-8 border border-ink-border space-y-6">
+                <div>
+                    <label for="name" class="block text-[11px] font-mono uppercase text-slate-500 mb-2 tracking-widest">Identity / Company</label>
+                    <input type="text" id="name" name="name" required class="w-full px-4 py-3 rounded-none bg-ink-deep border border-ink-border focus:outline-none focus:border-ronin transition text-sm text-slate-300">
+                </div>
+                <div>
+                    <label for="email" class="block text-[11px] font-mono uppercase text-slate-500 mb-2 tracking-widest">Digital Address (Email)</label>
+                    <input type="email" id="email" name="email" required class="w-full px-4 py-3 rounded-none bg-ink-deep border border-ink-border focus:outline-none focus:border-ronin transition text-sm text-slate-300">
+                </div>
+                <div>
+                    <label for="message" class="block text-[11px] font-mono uppercase text-slate-500 mb-2 tracking-widest">Scope of Venture</label>
+                    <textarea id="message" name="message" rows="4" required class="w-full px-4 py-3 rounded-none bg-ink-deep border border-ink-border focus:outline-none focus:border-ronin transition text-sm text-slate-300 resize-none"></textarea>
+                </div>
+                <button type="submit" class="w-full bg-ronin text-parchment font-serif tracking-widest py-3 hover:bg-ronin-dark transition">
+                    Send Signal
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- 9. FOOTER -->
+    <footer class="bg-ink-deep border-t border-ink-border py-10 text-xs font-mono text-slate-600">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <p>&copy; 2026 [Your Name]. The path goes ever onward.</p>
+            <div class="flex space-x-6">
+                <a href="#home" class="hover:text-slate-400 transition">Return to peak</a>
+                <a href="#" class="hover:text-slate-400 transition">Scroll Manifesto</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
